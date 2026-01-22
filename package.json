@@ -1,0 +1,31 @@
+{
+    "name": "xdev-website",
+    "private": true,
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "NEXT_PRIVATE_WEBPACK5=1 next dev --webpack",
+        "build": "NEXT_PRIVATE_WEBPACK5=1 next build --webpack",
+        "start": "next start",
+        "lint": "next lint",
+        "type-check": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@types/react": "^19.2.9",
+        "@types/react-dom": "^19.2.3",
+        "@xdev-asia/x-ui-react": "file:../packages/x-ui/packages/react",
+        "@xdev-asia/x-ui-core": "file:../packages/x-ui/packages/core",
+        "lucide-react": "^0.562.0",
+        "next": "^16.1.4",
+        "react": "^19.2.3",
+        "react-dom": "^19.2.3"
+    },
+    "devDependencies": {
+        "@tailwindcss/postcss": "^4.1.18",
+        "@types/node": "^24.10.9",
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.4.0",
+        "tailwindcss": "^4.1.18",
+        "typescript": "~5.9.3"
+    }
+}
